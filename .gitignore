@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+
+# Logs
+*.log
+
+# Secrets
+private_key.pem
+ledger.json
+topic_id.txt
+
+# OS files
+.DS_Store
+Thumbs.db
